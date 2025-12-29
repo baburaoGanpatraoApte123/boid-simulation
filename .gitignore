@@ -1,0 +1,8 @@
+#ignore C build files
+*.exe
+*.o
+*.dll
+*.a
+
+#ignore IDE settings
+.vscode/
